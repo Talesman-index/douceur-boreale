@@ -1,33 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
   <defs>
     <style>
-      .star-cyan { fill: #38BDF8; }
+      .badge-bg { fill: #FFF5ED; }
+      .badge-border { fill: none; stroke: #080c82; stroke-opacity: 0.12; stroke-width: 2.5; }
+      .star-cyan { fill: #0EA5E9; }
       .star-main { fill: #080c82; }
       .cloud-bg { fill: #080c82; opacity: 0.16; }
       .body-main { fill: #080c82; }
-      .wave-cyan { fill: #38BDF8; opacity: 0.9; }
-      @media (prefers-color-scheme: dark) {
-        .star-main { fill: #FFF5ED; }
-        .cloud-bg { fill: #FFF5ED; opacity: 0.25; }
-        .body-main { fill: #FFF5ED; }
-        .star-cyan { fill: #38BDF8; }
-        .wave-cyan { fill: #38BDF8; }
-      }
+      .wave-cyan { fill: #0EA5E9; opacity: 0.95; }
     </style>
   </defs>
 
-  <!-- Constellation d'étoiles boréales -->
-  <path class="star-main" d="M72 16 C72 23, 76 25, 83 25 C76 25, 72 27, 72 34 C72 27, 68 25, 61 25 C68 25, 72 23, 72 16 Z" />
-  <path class="star-cyan" d="M50 12 C50 17, 53 19, 58 19 C53 19, 50 21, 50 26 C50 21, 47 19, 42 19 C47 19, 50 17, 50 12 Z" />
-  <path class="star-main" opacity="0.8" d="M33 22 C33 25, 35 26, 38 26 C35 26, 33 27, 33 30 C33 27, 31 26, 28 26 C31 26, 33 25, 33 22 Z" />
+  <!-- Contour Rectangle Arrondi Élégant (Squircle Ivoire) -->
+  <rect class="badge-bg" x="3" y="3" width="94" height="94" rx="22" ry="22" />
+  <rect class="badge-border" x="3" y="3" width="94" height="94" rx="22" ry="22" />
 
-  <!-- Dôme nuageux doux -->
-  <path class="cloud-bg" d="M22 62 C15 62, 11 55, 14 48 C16 43, 21 40, 27 41 C29 32, 38 26, 48 26 C57 26, 65 31, 68 39 C72 37, 78 39, 81 44 C84 49, 82 56, 76 60 C80 62, 83 67, 81 72 C79 76, 73 78, 67 77 C61 80, 52 81, 44 80 C34 79, 26 75, 22 71 C18 69, 18 64, 22 62 Z" />
+  <!-- Logo Agrandie et parfaitement centré -->
+  <g transform="translate(50, 50) scale(1.08) translate(-50, -48)">
+    <!-- Constellation d'étoiles boréales -->
+    <path class="star-main" d="M72 16 C72 23, 76 25, 83 25 C76 25, 72 27, 72 34 C72 27, 68 25, 61 25 C68 25, 72 23, 72 16 Z" />
+    <path class="star-cyan" d="M50 12 C50 17, 53 19, 58 19 C53 19, 50 21, 50 26 C50 21, 47 19, 42 19 C47 19, 50 17, 50 12 Z" />
+    <path class="star-main" opacity="0.85" d="M33 22 C33 25, 35 26, 38 26 C35 26, 33 27, 33 30 C33 27, 31 26, 28 26 C31 26, 33 25, 33 22 Z" />
 
-  <!-- Forme principale : Oreiller moelleux & Drapé nid d'ange -->
-  <path class="body-main" d="M22 64 C28 48, 44 38, 64 42 C76 44, 82 52, 80 62 C78 71, 68 76, 54 75 C38 74, 25 70, 16 67 C14 62, 17 56, 23 54 C31 52, 38 56, 44 58 C52 61, 62 61, 69 57 C72 55, 73 51, 70 48 C66 44, 58 42, 50 43 C38 44, 28 52, 22 64 Z" />
+    <!-- Dôme nuageux doux -->
+    <path class="cloud-bg" d="M22 62 C15 62, 11 55, 14 48 C16 43, 21 40, 27 41 C29 32, 38 26, 48 26 C57 26, 65 31, 68 39 C72 37, 78 39, 81 44 C84 49, 82 56, 76 60 C80 62, 83 67, 81 72 C79 76, 73 78, 67 77 C61 80, 52 81, 44 80 C34 79, 26 75, 22 71 C18 69, 18 64, 22 62 Z" />
 
-  <!-- Vague fluide de satin de bambou -->
-  <path class="body-main" d="M12 73 C26 73, 38 68, 52 68 C66 68, 78 74, 88 77 C78 81, 62 82, 48 81 C32 80, 20 77, 12 73 Z" />
-  <path class="wave-cyan" d="M24 82 C38 82, 54 78, 72 80 C58 84, 42 85, 24 82 Z" />
+    <!-- Forme principale : Oreiller moelleux & Drapé nid d'ange -->
+    <path class="body-main" d="M22 64 C28 48, 44 38, 64 42 C76 44, 82 52, 80 62 C78 71, 68 76, 54 75 C38 74, 25 70, 16 67 C14 62, 17 56, 23 54 C31 52, 38 56, 44 58 C52 61, 62 61, 69 57 C72 55, 73 51, 70 48 C66 44, 58 42, 50 43 C38 44, 28 52, 22 64 Z" />
+
+    <!-- Vague fluide de satin de bambou -->
+    <path class="body-main" d="M12 73 C26 73, 38 68, 52 68 C66 68, 78 74, 88 77 C78 81, 62 82, 48 81 C32 80, 20 77, 12 73 Z" />
+    <path class="wave-cyan" d="M24 82 C38 82, 54 78, 72 80 C58 84, 42 85, 24 82 Z" />
+  </g>
 </svg>
