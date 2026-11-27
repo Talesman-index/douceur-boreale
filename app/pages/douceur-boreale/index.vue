@@ -72,7 +72,7 @@
             <circle cx="6" cy="18" r="3" />
             <circle cx="18" cy="16" r="3" />
           </svg>
-          <span>{{ isPlaying ? 'Sommeil nuage actif' : 'Musique douce sommeil' }}</span>
+          <span>{{ isPlaying ? 'Ambiance nuageuse active' : 'Musique nuageuse & calme' }}</span>
         </button>
       </div>
     </section>
@@ -1000,7 +1000,7 @@
             <circle cx="6" cy="18" r="3" />
             <circle cx="18" cy="16" r="3" />
           </svg>
-          <span class="hidden sm:inline text-[11px]">{{ isPlaying ? 'Bercement actif' : 'Musique douce' }}</span>
+          <span class="hidden sm:inline text-[11px]">{{ isPlaying ? 'Nuage actif' : 'Musique calme' }}</span>
         </button>
 
         <button

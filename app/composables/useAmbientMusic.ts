@@ -1,10 +1,10 @@
 /**
- * useAmbientMusic — Musique d'ambiance boréale ultra-douce pour le sommeil
+ * useAmbientMusic — Musique d'ambiance boréale nuageuse, lumineuse et calme (bon mood)
  * 
- * - Piste audio maîtresse : harmoniques 432 Hz, nappes de soie feutrées, respiration lente
- * - Boucle continue sans à-coups (30s seamless loop)
+ * - Piste audio maîtresse : nappes de synthé soyeuses (Cmaj9 / Fmaj9 / Am9 / G6), piano Rhodes feutré, carillons célestes
+ * - Boucle continue sans à-coups (32s seamless loop)
  * - Fondu d'entrée doux (fade-in 2.5s) et fondu de sortie soyeux (fade-out 1.5s)
- * - Volume calibré pour une écoute reposante (plage max 0.20)
+ * - Volume calibré pour une écoute reposante (plage max 0.22)
  */
 
 export function useAmbientMusic() {
