@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: "DM Sans", system-ui, -apple-system, sans-serif;
+    background-color: var(--maison-bg);
+    color: var(--maison-ink);
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: rgba(35, 50, 44, 0.08);
+  }
+
+  body {
+    overflow-x: hidden;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    text-wrap: balance;
+    scroll-margin-top: 6rem;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+}
+
+/* Tactile Press Feedback & Compositor-Friendly Transitions (Emil Kowalski guidelines) */
+.btn-press {
+  touch-action: manipulation;
+  transition: transform 160ms var(--ease-out), background-color 180ms ease, color 180ms ease, border-color 180ms ease;
+}
+
+.btn-press:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+/* Hover gated for pointer devices */
+@media (hover: hover) and (pointer: fine) {
+  .card-zoom-img {
+    transition: transform 420ms var(--ease-out);
+  }
+  .group:hover .card-zoom-img {
+    transform: scale(1.035);
+  }
+}
+
+/* Tabular numbers for prices and quantities */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Reduced motion accessibility */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,40 @@
+/* ==========================================================================
+   LES TROIS LUMIÈRES BORÉALES — DESIGN TOKENS
+   ========================================================================== */
+
+:root {
+  /* Maison mère — Signature d'architecture */
+  --maison-bg: #F6F3ED;
+  --maison-ink: #23322C;
+  --maison-sand: #C7B79D;
+  --maison-muted: #5A6660;
+  --maison-border: rgba(35, 50, 44, 0.12);
+
+  /* Douceur Boréale — Éditoriale, feutrée, aérienne */
+  --douceur-bg: #F7F4EF;
+  --douceur-mist: #E9EFF2;
+  --douceur-primary: #32475A;
+  --douceur-sky: #AFC7D6;
+  --douceur-sage: #A7B6A7;
+  --douceur-ink: #293440;
+  --douceur-sand: #D6C5B2;
+  --douceur-border: rgba(41, 52, 64, 0.12);
+
+  /* Saveurs Lumière — Solaire, culturelle, gastronomique */
+  --saveurs-bg: #FFF6E8;
+  --saveurs-primary: #115A37;
+  --saveurs-accent: #F4A21B;
+  --saveurs-terracotta: #CB5B2C;
+  --saveurs-leaf: #86A34C;
+  --saveurs-ink: #163329;
+  --saveurs-sand: #F3E4CB;
+  --saveurs-border: rgba(22, 51, 41, 0.14);
+
+  /* Motion & Easing (Emil Kowalski Design Engineering) */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+  --duration-fast: 160ms;
+  --duration-normal: 240ms;
+  --duration-portal: 520ms;
+}

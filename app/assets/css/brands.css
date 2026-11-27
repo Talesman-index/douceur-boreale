@@ -1,0 +1,51 @@
+/* ==========================================================================
+   BRAND THEMING & SCOPED UNIVERSES
+   ========================================================================== */
+
+[data-brand="maison"] {
+  --theme-bg: var(--maison-bg);
+  --theme-surface: #EFECE5;
+  --theme-ink: var(--maison-ink);
+  --theme-primary: var(--maison-ink);
+  --theme-accent: var(--maison-sand);
+  --theme-border: var(--maison-border);
+}
+
+[data-brand="douceur-boreale"] {
+  --theme-bg: var(--douceur-bg);
+  --theme-surface: var(--douceur-mist);
+  --theme-ink: var(--douceur-ink);
+  --theme-primary: var(--douceur-primary);
+  --theme-accent: var(--douceur-sky);
+  --theme-border: var(--douceur-border);
+}
+
+[data-brand="saveurs-lumiere"] {
+  --theme-bg: var(--saveurs-bg);
+  --theme-surface: var(--saveurs-sand);
+  --theme-ink: var(--saveurs-ink);
+  --theme-primary: var(--saveurs-primary);
+  --theme-accent: var(--saveurs-accent);
+  --theme-border: var(--saveurs-border);
+}
+
+/* Liquid Glass Optical Surface (Apple Vision Pro / liquid-glass-js inspired) */
+.liquid-glass-surface {
+  background: rgba(255, 255, 255, 0.74);
+  backdrop-filter: blur(20px) saturate(165%);
+  -webkit-backdrop-filter: blur(20px) saturate(165%);
+  box-shadow:
+    inset 0 1px 1px 0 rgba(255, 255, 255, 0.85),
+    inset 0 -1px 2px 0 rgba(35, 50, 44, 0.08),
+    0 18px 38px -15px rgba(25, 36, 32, 0.14);
+}
+
+.liquid-glass-dark {
+  background: rgba(20, 38, 30, 0.78);
+  backdrop-filter: blur(22px) saturate(170%);
+  -webkit-backdrop-filter: blur(22px) saturate(170%);
+  box-shadow:
+    inset 0 1px 1px 0 rgba(255, 255, 255, 0.28),
+    inset 0 -1px 2px 0 rgba(0, 0, 0, 0.45),
+    0 20px 44px -15px rgba(0, 0, 0, 0.45);
+}

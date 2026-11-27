@@ -1,0 +1,26 @@
+# Nuxt & Nitro build outputs
+.nuxt
+.output
+dist
+
+# Node dependencies
+node_modules
+
+# Environment & credentials
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test reports & temp
+test-results
+playwright-report
+blob-report
+coverage
+*.log
+
+# Scratch scripts & temporary screenshots
+scratch

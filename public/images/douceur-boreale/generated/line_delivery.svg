@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke="#1b2a6b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <!-- porte -->
+  <path d="M250 262V58h96v204"/>
+  <rect x="266" y="76" width="64" height="44" rx="6"/>
+  <path d="M298 76v44M266 98h64" opacity=".5"/>
+  <circle cx="330" cy="176" r="4"/>
+  <path d="M236 262h128"/>
+  <!-- colis -->
+  <path d="M84 170l70-26 70 26v64l-70 26-70-26z"/>
+  <path d="M84 170l70 26 70-26M154 196v64"/>
+  <path d="M119 157l70 26v22"/>
+  <!-- étiquette zz -->
+  <rect x="98" y="198" width="40" height="28" rx="8" transform="rotate(20 118 212)"/>
+  <path d="M108 204h10l-10 12h10M122 208h9l-9 11h9" stroke-width="2.5" transform="rotate(20 118 212)"/>
+  <!-- mouvement -->
+  <path d="M30 186h30M40 206h22M30 226h30" opacity=".5"/>
+  <!-- cœurs -->
+  <path d="M190 112c-6-8-18-2-12 8l12 10 12-10c6-10-6-16-12-8z"/>
+  <path d="M222 82c-4-5-12-1-8 5l8 7 8-7c4-6-4-10-8-5z"/>
+</svg>

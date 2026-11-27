@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke="#1b2a6b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <!-- lune & étoiles -->
+  <path d="M322 40a28 28 0 1 0 26 38 22 22 0 1 1-26-38z"/>
+  <path d="M270 40v12M264 46h12M360 120v10M355 125h10" stroke-width="2.5"/>
+  <!-- z -->
+  <path d="M150 112h14l-14 16h14M174 86h11l-11 13h11M194 64h8l-8 10h8" stroke-width="2.5"/>
+  <!-- lit -->
+  <path d="M40 252V160c0-14 10-24 24-24s24 10 24 24v34"/>
+  <path d="M40 222h320v20H40M50 242v12M350 242v12"/>
+  <!-- oreiller + tête -->
+  <path d="M84 212c-4-16 6-26 26-26h18c18 0 24 12 18 26"/>
+  <circle cx="128" cy="184" r="16"/>
+  <path d="M121 183c2 2 5 2 7 0M132 183c2 2 5 2 7 0"/>
+  <path d="M114 170c6-10 22-12 30-2" opacity=".7"/>
+  <!-- couette -->
+  <path d="M146 206c30-34 90-40 140-30 34 7 56 18 64 30v16"/>
+  <path d="M196 184c8 10 8 24 2 36M248 176c8 12 8 30 2 44" opacity=".55"/>
+  <!-- chat roulé -->
+  <path d="M226 168c-6-22 18-34 40-30 24 4 34 18 30 30"/>
+  <path d="M296 168c4 6-4 12-14 10"/>
+  <path d="M236 150l-4-16 14 8M256 140l6-14 6 16"/>
+  <path d="M244 154c2 2 4 2 6 0M256 152c2 2 4 2 6 0" stroke-width="2.5"/>
+</svg>

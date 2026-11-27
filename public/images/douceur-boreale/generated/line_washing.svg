@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke="#1b2a6b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <!-- machine -->
+  <rect x="150" y="40" width="160" height="210" rx="16"/>
+  <path d="M150 84h160"/>
+  <circle cx="178" cy="62" r="7"/>
+  <path d="M206 62h36M262 58v8M280 58v8"/>
+  <circle cx="230" cy="165" r="56"/>
+  <circle cx="230" cy="165" r="42"/>
+  <!-- drap qui sort du hublot -->
+  <path d="M200 176c-18 4-34 18-46 34-10 14-28 22-46 20"/>
+  <path d="M206 192c-12 10-24 26-30 40-4 8-14 14-24 14"/>
+  <path d="M150 232c-6 6-18 10-30 8"/>
+  <!-- bulles -->
+  <circle cx="236" cy="150" r="6"/>
+  <circle cx="252" cy="172" r="4"/>
+  <circle cx="220" cy="140" r="3"/>
+  <circle cx="330" cy="70" r="7"/>
+  <circle cx="348" cy="46" r="4"/>
+  <!-- pile de draps pliés -->
+  <rect x="40" y="226" width="86" height="24" rx="10"/>
+  <rect x="48" y="202" width="72" height="24" rx="10"/>
+  <path d="M60 214h2M74 214h2M88 214h2M102 214h2M56 238h2M72 238h2M88 238h2M104 238h2" stroke-width="3.5"/>
+  <!-- sol -->
+  <path d="M24 262h352" opacity=".3"/>
+</svg>
