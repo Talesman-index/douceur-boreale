@@ -74,7 +74,7 @@
 
     <!-- 4. GRANDE SIGNATURE TYPOGRAPHIQUE POSÉE DANS LES NUAGES -->
     <div class="db-footer-wordmark-veil" aria-hidden="true" translate="no">
-      Douceur <em>Boréale</em>
+      Douceur Boréale
     </div>
   </footer>
 

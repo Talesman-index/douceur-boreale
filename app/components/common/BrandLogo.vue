@@ -100,35 +100,25 @@
       class="flex flex-col shrink-0"
       :class="layout === 'stacked' ? 'items-center text-center' : 'text-left'"
     >
-      <!-- Douceur Boréale : Duo typographique agrandi et proportionné -->
+      <!-- Douceur Boréale : Typographie unifiée (Moderne, Prestige & Épurée) -->
       <div
         v-if="brand === 'douceur-boreale'"
-        class="flex items-baseline leading-none tracking-tight"
+        class="flex items-baseline leading-none tracking-tight font-sans font-extrabold"
+        :class="[
+          layout === 'stacked'
+            ? 'text-2xl sm:text-3xl'
+            : compact
+              ? 'text-lg sm:text-xl'
+              : 'text-xl sm:text-2xl xl:text-[1.75rem]'
+        ]"
         translate="no"
       >
-        <span
-          class="font-sans font-extrabold tracking-tight"
-          :class="[
-            layout === 'stacked'
-              ? 'text-2xl sm:text-3xl'
-              : compact
-                ? 'text-lg sm:text-xl'
-                : 'text-xl sm:text-2xl xl:text-[1.75rem]',
-            textColorClass
-          ]"
-        >
+        <span :class="textColorClass">
           Douceur
         </span>
         <span
-          class="font-editorial italic font-medium ml-1.5"
-          :class="[
-            layout === 'stacked'
-              ? 'text-2xl sm:text-3xl'
-              : compact
-                ? 'text-xl sm:text-2xl'
-                : 'text-2xl sm:text-3xl xl:text-[2.1rem]',
-            theme === 'dark' ? 'text-[#B0DEFF]' : textColorClass
-          ]"
+          class="ml-1.5"
+          :class="theme === 'dark' ? 'text-[#B0DEFF]' : textColorClass"
         >
           Boréale
         </span>
