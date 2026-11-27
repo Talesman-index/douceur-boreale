@@ -759,7 +759,7 @@
           <p class="text-[#39386b] leading-relaxed">
             Le coton est un classique, la microfibre est bon marché. Le satin de bambou réunit ce que vous cherchez vraiment&nbsp;: la douceur, la fraîcheur et la tranquillité d’esprit.
           </p>
-          <img src="/images/douceur-boreale/generated/line_sleeping_cat.svg" alt="" loading="lazy" class="w-56 mix-blend-multiply" />
+          <img src="/images/douceur-boreale/generated/line_sleeping_cat.png" alt="Illustration personne et chat endormis sous la lune" loading="lazy" class="w-56 mix-blend-multiply" />
         </div>
         <div class="lg:col-span-7 rounded-3xl bg-white border border-[#080c82]/10 shadow-[0_20px_50px_-30px_rgba(8,12,130,0.35)] overflow-hidden">
           <table class="w-full text-sm">
@@ -1293,17 +1293,17 @@ const lifePerks = [
   {
     title: 'Frais l’été, cosy l’hiver',
     text: 'La fibre de bambou évacue l’humidité et suit votre température, des canicules de juillet aux nuits de janvier.',
-    image: '/images/douceur-boreale/generated/line_thermo.svg'
+    image: '/images/douceur-boreale/generated/line_thermo.png'
   },
   {
     title: 'Lavable à 30 °C',
     text: 'Cycle délicat, séchage à l’air libre, zéro repassage. Des draps faits pour la vraie vie, pas pour la vitrine.',
-    image: '/images/douceur-boreale/generated/line_washing.svg'
+    image: '/images/douceur-boreale/generated/line_washing.png'
   },
   {
     title: 'Livré chez vous en douceur',
     text: 'Expédition rapide depuis Montréal partout au Québec et au Canada, offerte dès 100 $ d’achat.',
-    image: '/images/douceur-boreale/generated/line_delivery.svg'
+    image: '/images/douceur-boreale/generated/line_delivery.png'
   }
 ]
 
