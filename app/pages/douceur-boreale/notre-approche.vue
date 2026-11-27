@@ -11,3 +11,5 @@ definePageMeta({
 
 await navigateTo('/notre-approche', { redirectCode: 301, replace: true })
 </script>
+
+<style scoped></style>

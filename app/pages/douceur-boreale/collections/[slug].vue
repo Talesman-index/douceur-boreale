@@ -14,3 +14,5 @@ definePageMeta({
 
 await navigateTo(`/collections/${slug}`, { redirectCode: 301, replace: true })
 </script>
+
+<style scoped></style>

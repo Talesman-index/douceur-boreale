@@ -37,6 +37,13 @@ export default defineNuxtConfig({
       ]
     }
   },
+  routeRules: {
+    '/douceur-boreale': { redirect: { to: '/', statusCode: 301 } },
+    '/douceur-boreale/catalogue': { redirect: { to: '/catalogue', statusCode: 301 } },
+    '/douceur-boreale/notre-approche': { redirect: { to: '/notre-approche', statusCode: 301 } },
+    '/douceur-boreale/collections/**': { redirect: { to: '/collections/**', statusCode: 301 } },
+    '/douceur-boreale/produit/**': { redirect: { to: '/produit/**', statusCode: 301 } }
+  },
   runtimeConfig: {
     commerceAdapter: process.env.COMMERCE_ADAPTER || 'mock',
     shopifyStorefrontToken: process.env.SHOPIFY_STOREFRONT_TOKEN || '',
