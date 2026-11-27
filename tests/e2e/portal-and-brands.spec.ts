@@ -1,9 +1,13 @@
 import { test, expect } from '@playwright/test'
 
 test.describe('Les Trois Lumières Boréales — E2E MVP Verification', () => {
-  test('Root redirects directly to Douceur Boréale', async ({ page }) => {
+  test('Root directly displays Douceur Boréale homepage and legacy route redirects', async ({ page }) => {
     await page.goto('/')
-    await expect(page).toHaveURL(/\/douceur-boreale/)
+    await expect(page.locator('h1')).toContainText('Dormir sur un nuage')
+
+    // Visiting legacy /douceur-boreale cleanly redirects to root
+    await page.goto('/douceur-boreale')
+    await page.waitForURL(/^https?:\/\/[^\/]+\/?$/)
     await expect(page.locator('h1')).toContainText('Dormir sur un nuage')
   })
 

@@ -120,7 +120,7 @@ const primaryImage = computed(() => props.product.images[0] || null)
 
 const productUrl = computed(() => {
   if (props.product.brandId === 'douceur-boreale') {
-    return `/douceur-boreale/produit/${props.product.slug}`
+    return `/produit/${props.product.slug}`
   }
   return `/saveurs-lumiere/produit/${props.product.slug}`
 })

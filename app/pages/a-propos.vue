@@ -83,7 +83,7 @@
         </p>
       </div>
       <NuxtLink
-        to="/douceur-boreale/catalogue"
+        to="/catalogue"
         class="px-8 py-4 rounded-full bg-[#fff5ed] text-[#0b0e4c] hover:bg-[#dfe9ff] text-sm font-bold uppercase tracking-wider transition-colors shadow-md btn-press shrink-0"
       >
         Découvrir la collection →

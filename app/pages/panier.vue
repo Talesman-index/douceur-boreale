@@ -3,11 +3,11 @@
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
       <!-- Fil d'Ariane & Navigation retour -->
       <nav aria-label="Fil d'Ariane" class="flex items-center gap-2 text-xs font-semibold text-[#6588A8]">
-        <NuxtLink to="/douceur-boreale" class="hover:text-[#080c82] transition-colors">
+        <NuxtLink to="/" class="hover:text-[#080c82] transition-colors">
           Douceur Boréale
         </NuxtLink>
         <span>/</span>
-        <NuxtLink to="/douceur-boreale/catalogue" class="hover:text-[#080c82] transition-colors">
+        <NuxtLink to="/catalogue" class="hover:text-[#080c82] transition-colors">
           Catalogue
         </NuxtLink>
         <span>/</span>
@@ -86,7 +86,7 @@
         </div>
         <div class="pt-2">
           <NuxtLink
-            to="/douceur-boreale/catalogue"
+            to="/catalogue"
             class="inline-block px-8 py-3.5 rounded-full bg-[#080c82] hover:bg-[#0b0e4c] text-[#fff5ed] text-xs font-bold uppercase tracking-wider transition-all shadow-md hover:shadow-lg btn-press"
           >
             Explorer nos parures de lit →
@@ -138,7 +138,7 @@
                 />
                 <div class="space-y-1 min-w-0">
                   <NuxtLink
-                    :to="`/douceur-boreale/produit/${item.productSlug}`"
+                    :to="`/produit/${item.productSlug}`"
                     class="font-bold text-base text-[#080c82] hover:underline block truncate"
                   >
                     {{ item.productName }}
@@ -272,7 +272,7 @@
           <!-- Lien retour catalogue -->
           <div class="pt-4">
             <NuxtLink
-              to="/douceur-boreale/catalogue"
+              to="/catalogue"
               class="inline-flex items-center gap-2 text-xs font-bold text-[#080c82] hover:underline"
             >
               <span>←</span>

@@ -24,7 +24,7 @@
           Fermez les yeux, <em>la nuit s’occupe du reste.</em>
         </h2>
         <div class="db-footer-cta-row">
-          <NuxtLink to="/douceur-boreale/catalogue" class="db-footer-pill">
+          <NuxtLink to="/catalogue" class="db-footer-pill">
             Voir la collection <span aria-hidden="true">↗</span>
           </NuxtLink>
           <a href="#main-content" class="db-footer-top-link">
@@ -36,7 +36,7 @@
       <!-- 2. NAVIGATION ÉPURÉE EN 3 COLONNES SANS CARTES -->
       <div class="db-footer-grid">
         <div class="db-footer-about">
-          <NuxtLink to="/douceur-boreale" class="inline-block">
+          <NuxtLink to="/" class="inline-block">
             <CommonBrandLogo brand="douceur-boreale" theme="dark" />
           </NuxtLink>
           <p class="mt-3">
@@ -47,9 +47,9 @@
         <nav aria-label="Explorer Douceur Boréale" class="db-footer-nav-col">
           <h3>La maison</h3>
           <ul>
-            <li><NuxtLink to="/douceur-boreale/catalogue">Draps &amp; Parures</NuxtLink></li>
-            <li><NuxtLink to="/douceur-boreale#science-bambou">Satin de bambou</NuxtLink></li>
-            <li><NuxtLink to="/douceur-boreale/notre-approche">Savoir-faire</NuxtLink></li>
+            <li><NuxtLink to="/catalogue">Draps &amp; Parures</NuxtLink></li>
+            <li><NuxtLink to="/#science-bambou">Satin de bambou</NuxtLink></li>
+            <li><NuxtLink to="/notre-approche">Savoir-faire</NuxtLink></li>
             <li><NuxtLink to="/faq">Questions fréquentes</NuxtLink></li>
           </ul>
         </nav>

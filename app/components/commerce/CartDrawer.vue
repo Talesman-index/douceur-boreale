@@ -90,7 +90,7 @@
             </div>
             <div class="pt-2">
               <NuxtLink
-                to="/douceur-boreale/catalogue"
+                to="/catalogue"
                 class="inline-block px-6 py-3 rounded-full bg-[#080c82] text-[#fff5ed] text-xs font-bold uppercase tracking-wider hover:bg-[#0b0e4c] transition-all shadow-sm btn-press"
                 @click="closeDrawer"
               >
@@ -136,7 +136,7 @@
                 <div class="flex-1 min-w-0 flex flex-col justify-between">
                   <div>
                     <NuxtLink
-                      :to="`/douceur-boreale/produit/${item.productSlug}`"
+                      :to="`/produit/${item.productSlug}`"
                       class="text-sm font-bold text-[#080c82] hover:underline block truncate"
                       @click="closeDrawer"
                     >

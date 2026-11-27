@@ -56,22 +56,22 @@
           class="hidden md:flex items-center gap-5 lg:gap-8 justify-self-start shrink-0"
         >
           <NuxtLink
-            to="/douceur-boreale/catalogue"
+            to="/catalogue"
             class="db-nav-link"
-            :class="{ 'is-active': route.path === '/douceur-boreale/catalogue' }"
+            :class="{ 'is-active': route.path === '/catalogue' }"
           >
             Draps &amp; Parures
           </NuxtLink>
           <a
-            href="/douceur-boreale#science-bambou"
+            href="/#science-bambou"
             class="db-nav-link"
           >
             Satin de bambou
           </a>
           <NuxtLink
-            to="/douceur-boreale/notre-approche"
+            to="/notre-approche"
             class="db-nav-link"
-            :class="{ 'is-active': route.path === '/douceur-boreale/notre-approche' }"
+            :class="{ 'is-active': route.path === '/notre-approche' }"
           >
             Savoir-faire
           </NuxtLink>
@@ -80,7 +80,7 @@
         <!-- 2. CENTRE (ou Gauche sur mobile) : Logo Signature Douceur Boréale -->
         <div class="flex items-center justify-self-start md:justify-self-center shrink-0">
           <NuxtLink
-            to="/douceur-boreale"
+            to="/"
             class="group flex items-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#080c82] focus-visible:ring-offset-2 rounded-xl py-1 transition-transform duration-200"
             aria-label="Douceur Boréale, retour à l’accueil"
             translate="no"
@@ -92,7 +92,7 @@
         <!-- 3. DROITE : Actions & Panier -->
         <div class="flex items-center gap-2.5 sm:gap-3.5 justify-self-end shrink-0">
           <NuxtLink
-            to="/douceur-boreale/catalogue"
+            to="/catalogue"
             class="hidden lg:inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#080c82] text-[#fff5ed] hover:bg-[#0b0e4c] text-xs font-bold uppercase tracking-wider transition-all duration-200 shadow-xs hover:shadow-sm btn-press"
           >
             <span>Magasiner</span>
@@ -168,7 +168,7 @@
         class="md:hidden relative z-50 border-t border-b border-[#080c82]/15 bg-[#fff5ed] px-5 py-6 space-y-5 shadow-2xl"
       >
         <NuxtLink
-          to="/douceur-boreale/catalogue"
+          to="/catalogue"
           class="flex items-center justify-between w-full p-3.5 rounded-2xl bg-[#080c82] text-[#fff5ed] font-bold text-sm shadow-sm"
           @click="mobileMenuOpen = false"
         >
@@ -178,7 +178,7 @@
 
         <nav class="space-y-1">
           <NuxtLink
-            to="/douceur-boreale/catalogue"
+            to="/catalogue"
             class="flex items-center justify-between py-3 px-2 rounded-xl text-sm font-semibold text-[#080c82] hover:bg-[#080c82]/5"
             @click="mobileMenuOpen = false"
           >
@@ -186,7 +186,7 @@
             <span class="text-xs opacity-60">Collections 300 fils</span>
           </NuxtLink>
           <a
-            href="/douceur-boreale#science-bambou"
+            href="/#science-bambou"
             class="flex items-center justify-between py-3 px-2 rounded-xl text-sm font-semibold text-[#080c82] hover:bg-[#080c82]/5"
             @click="mobileMenuOpen = false"
           >
@@ -194,7 +194,7 @@
             <span class="text-xs opacity-60">Thermorégulation &amp; Douceur</span>
           </a>
           <NuxtLink
-            to="/douceur-boreale/notre-approche"
+            to="/notre-approche"
             class="flex items-center justify-between py-3 px-2 rounded-xl text-sm font-semibold text-[#080c82] hover:bg-[#080c82]/5"
             @click="mobileMenuOpen = false"
           >
@@ -280,7 +280,7 @@
         </template>
 
         <template v-else>
-          <NuxtLink to="/douceur-boreale" class="px-2.5 xl:px-3.5 py-1.5 rounded-full text-[11px] xl:text-xs font-semibold tracking-wider uppercase transition-all duration-200 text-[#2B231D] hover:bg-black/5 whitespace-nowrap shrink-0">
+          <NuxtLink to="/" class="px-2.5 xl:px-3.5 py-1.5 rounded-full text-[11px] xl:text-xs font-semibold tracking-wider uppercase transition-all duration-200 text-[#2B231D] hover:bg-black/5 whitespace-nowrap shrink-0">
             Douceur Boréale
           </NuxtLink>
           <NuxtLink to="/saveurs-lumiere" class="px-2.5 xl:px-3.5 py-1.5 rounded-full text-[11px] xl:text-xs font-semibold tracking-wider uppercase transition-all duration-200 text-[#2B231D] hover:bg-black/5 whitespace-nowrap shrink-0">
@@ -295,7 +295,7 @@
       <div class="flex items-center gap-2 sm:gap-3 shrink-0">
         <div class="hidden sm:inline-flex lg:hidden xl:inline-flex items-center p-0.5 sm:p-1 rounded-full bg-[#EAE4DC]/70 border border-black/5 text-xs shrink-0 whitespace-nowrap">
           <NuxtLink
-            to="/douceur-boreale"
+            to="/"
             class="px-2.5 sm:px-3 py-1 rounded-full text-[10px] sm:text-[11px] font-semibold tracking-wide transition-all duration-200 whitespace-nowrap shrink-0 btn-press flex items-center text-[#7A6B5D] hover:text-[#2B231D]"
           >
             <span class="inline-block w-1.5 h-1.5 rounded-full bg-[#32475A] mr-1.5 shrink-0" />
@@ -369,7 +369,7 @@
         </NuxtLink>
       </template>
       <div class="pt-3 border-t border-black/10 flex items-center justify-between text-xs text-[#7A6B5D]">
-        <NuxtLink to="/douceur-boreale" @click="mobileMenuOpen = false">Douceur Boréale</NuxtLink>
+        <NuxtLink to="/" @click="mobileMenuOpen = false">Douceur Boréale</NuxtLink>
         <span>•</span>
         <NuxtLink to="/contact" @click="mobileMenuOpen = false">Contact</NuxtLink>
         <span>•</span>
@@ -478,9 +478,9 @@ const currentBrandLabel = computed(() => {
 })
 
 const brandHomeUrl = computed(() => {
-  if (props.brandContext === 'douceur-boreale') return '/douceur-boreale'
+  if (props.brandContext === 'douceur-boreale') return '/'
   if (props.brandContext === 'saveurs-lumiere') return '/saveurs-lumiere'
-  return '/douceur-boreale'
+  return '/'
 })
 
 const headerClasses = computed(() => {
