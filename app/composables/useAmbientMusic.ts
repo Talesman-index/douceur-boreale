@@ -1,8 +1,9 @@
 /**
- * useAmbientMusic — Musique d'ambiance boréale nuageuse, lumineuse et calme (bon mood)
+ * useAmbientMusic — Musique d'ambiance nuageuse, lumineuse et calme (activation / désactivation utilisateur)
  * 
+ * - Lecture unique contrôlée par l'utilisateur (pas de boucle infinie automatique)
  * - Piste audio maîtresse : nappes de synthé soyeuses (Cmaj9 / Fmaj9 / Am9 / G6), piano Rhodes feutré, carillons célestes
- * - Boucle continue sans à-coups (32s seamless loop)
+ * - Arrêt automatique à la fin du morceau ou sur clic utilisateur
  * - Fondu d'entrée doux (fade-in 2.5s) et fondu de sortie soyeux (fade-out 1.5s)
  * - Volume calibré pour une écoute reposante (plage max 0.22)
  */
@@ -18,12 +19,20 @@ export function useAmbientMusic() {
     if (!import.meta.client) return null
     if (!audioElement) {
       audioElement = new Audio('/audio/douceur-boreale-sommeil.wav')
-      audioElement.loop = true
+      audioElement.loop = false // Pas de boucle automatique selon le souhait de l'utilisateur
       audioElement.preload = 'auto'
       audioElement.volume = 0
 
       audioElement.addEventListener('canplaythrough', () => {
         isLoaded.value = true
+      })
+
+      audioElement.addEventListener('ended', () => {
+        isPlaying.value = false
+        if (audioElement) {
+          audioElement.currentTime = 0
+          audioElement.volume = 0
+        }
       })
     }
     return audioElement
