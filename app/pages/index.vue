@@ -29,10 +29,10 @@
 
       <figure class="bed-scene" :style="bedSceneStyle">
         <img
-          src="/images/douceur-boreale/hero_bed_sheep_bamboo.webp"
-          alt="Lit en bois clair, draps en bambou vert sauge et ivoire, trois petits moutons et des bambous"
-          width="1430"
-          height="711"
+          src="/images/douceur-boreale/hero_bed_bamboo.webp"
+          alt="Lit en bois clair, draps en bambou soyeux vert sauge et ivoire et bambous"
+          width="1024"
+          height="508"
           fetchpriority="high"
         />
       </figure>
