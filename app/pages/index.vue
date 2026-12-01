@@ -7,50 +7,166 @@
     />
 
     <!-- ===================================================================
-         1. HERO SECTION : DORMIR SUR UN NUAGE
-         Cycle céleste boréal (jour, crépuscule, nuit étoilée), nuages en dérive
-         et scène centrale du lit en bois clair, draps bambou et petits moutons.
+         1. HERO SECTION DOUBLE : SLIDE 1 (NUAGES) + SLIDE 2 (ÉDITORIAL SATIN)
          =================================================================== -->
     <section
-      class="db-hero"
+      class="db-hero-wrapper relative overflow-hidden"
       :data-paused="heroPaused ? '' : undefined"
-      aria-labelledby="douceur-hero-title"
+      aria-label="Présentation Douceur Boréale"
+      @mouseenter="heroSliderPaused = true"
+      @mouseleave="heroSliderPaused = false"
+      @focusin="heroSliderPaused = true"
+      @focusout="heroSliderPaused = false"
     >
-      <div class="sky sky--dusk animated" aria-hidden="true" />
-      <div class="sky sky--night animated" aria-hidden="true">
-        <div class="stars" />
+      <!-- SLIDE 1 : DORMIR SUR UN NUAGE -->
+      <div
+        class="db-hero db-hero-slide"
+        :class="activeHeroSlide === 0 ? 'is-active' : 'is-inactive'"
+        :aria-hidden="activeHeroSlide !== 0 ? 'true' : undefined"
+      >
+        <div class="sky sky--dusk animated" aria-hidden="true" />
+        <div class="sky sky--night animated" aria-hidden="true">
+          <div class="stars" />
+        </div>
+
+        <div class="cloud cloud--upper-left animated" :style="cloudLeftStyle" aria-hidden="true" />
+        <div class="cloud cloud--upper-right animated" :style="cloudRightStyle" aria-hidden="true" />
+        <div class="cloud cloud--small animated" aria-hidden="true" />
+        <div class="cloud cloud--base-left animated" :style="cloudLeftStyle" aria-hidden="true" />
+        <div class="cloud cloud--base-right animated" :style="cloudRightStyle" aria-hidden="true" />
+
+        <figure class="bed-scene" :style="bedSceneStyle">
+          <img
+            src="/images/douceur-boreale/hero_bed_bamboo.webp"
+            alt="Lit en bois clair, draps en bambou soyeux vert sauge et ivoire et bambous"
+            width="1024"
+            height="508"
+            fetchpriority="high"
+          />
+        </figure>
+
+        <div class="cloud cloud--front animated" aria-hidden="true" />
+        <div class="haze" aria-hidden="true" />
+
+        <div class="hero-copy" :style="heroCopyStyle">
+          <h1 id="douceur-hero-title">
+            Dormir sur <em>un nuage.</em>
+          </h1>
+          <p>Du linge de lit en bambou pour des nuits douces en toute saison.</p>
+          <NuxtLink
+            to="/catalogue"
+            class="db-pill hero-cta"
+            :tabindex="activeHeroSlide === 0 ? 0 : -1"
+          >
+            Découvrir la collection <span aria-hidden="true">↗</span>
+          </NuxtLink>
+        </div>
       </div>
 
-      <div class="cloud cloud--upper-left animated" :style="cloudLeftStyle" aria-hidden="true" />
-      <div class="cloud cloud--upper-right animated" :style="cloudRightStyle" aria-hidden="true" />
-      <div class="cloud cloud--small animated" aria-hidden="true" />
-      <div class="cloud cloud--base-left animated" :style="cloudLeftStyle" aria-hidden="true" />
-      <div class="cloud cloud--base-right animated" :style="cloudRightStyle" aria-hidden="true" />
-
-      <figure class="bed-scene" :style="bedSceneStyle">
+      <!-- SLIDE 2 : HERO ÉDITORIAL SATIN (OPTION 3 — SANS SURTITRE, TITRE AGRANDI) -->
+      <div
+        class="db-hero-editorial db-hero-slide"
+        :class="activeHeroSlide === 1 ? 'is-active' : 'is-inactive'"
+        :aria-hidden="activeHeroSlide !== 1 ? 'true' : undefined"
+      >
         <img
-          src="/images/douceur-boreale/hero_bed_bamboo.webp"
-          alt="Lit en bois clair, draps en bambou soyeux vert sauge et ivoire et bambous"
-          width="1024"
-          height="508"
-          fetchpriority="high"
+          src="/images/douceur-boreale/hero-editorial-satin.webp"
+          alt="Femme souriante enveloppée dans des draps en satin de bambou gris perle Douceur Boréale"
+          class="absolute inset-0 w-full h-full object-cover object-[76%_42%] lg:object-[72%_45%]"
+          width="2560"
+          height="1707"
         />
-      </figure>
 
-      <div class="cloud cloud--front animated" aria-hidden="true" />
-      <div class="haze" aria-hidden="true" />
+        <!-- Voile atmosphérique bleu nuit à gauche (laisse le visage 100 % lumineux à droite) -->
+        <div
+          class="absolute inset-0 pointer-events-none"
+          style="background: linear-gradient(95deg, rgba(8,12,82,0.84) 0%, rgba(16,22,74,0.58) 44%, rgba(16,22,74,0.12) 66%, rgba(16,22,74,0) 82%);"
+          aria-hidden="true"
+        />
+        <div
+          class="absolute inset-0 lg:hidden pointer-events-none"
+          style="background: linear-gradient(180deg, rgba(8,12,82,0.18) 0%, rgba(8,12,82,0.78) 64%, rgba(8,12,82,0.92) 100%);"
+          aria-hidden="true"
+        />
 
-      <div class="hero-copy" :style="heroCopyStyle">
-        <h1 id="douceur-hero-title">
-          Dormir sur <em>un nuage.</em>
-        </h1>
-        <p>Du linge de lit en bambou pour des nuits douces en toute saison.</p>
-        <NuxtLink
-          to="/catalogue"
-          class="db-pill hero-cta"
-        >
-          Découvrir la collection <span aria-hidden="true">↗</span>
-        </NuxtLink>
+        <div class="relative z-10 max-w-7xl mx-auto w-full h-full px-6 sm:px-10 lg:px-16 flex items-end lg:items-center pb-20 lg:pb-0">
+          <div class="w-full lg:w-[54%] text-left text-[#fff5ed]">
+            <h2 class="db-hero-editorial-title font-sans font-extrabold text-[#fff5ed] leading-[1.01] tracking-[-0.038em] drop-shadow-[0_4px_24px_rgba(8,12,82,0.35)]">
+              On n’a plus envie de
+              <span class="block italic font-extrabold text-[#c7e6ff] mt-1.5">quitter son lit.</span>
+            </h2>
+
+            <p class="mt-6 text-base sm:text-lg xl:text-[1.15rem] text-[#fff5ed]/90 leading-relaxed max-w-lg font-normal">
+              Un tombé fluide, une fraîcheur immédiate au toucher et une douceur qui s’embellit lavage après lavage. Le confort 4 saisons signé Montréal.
+            </p>
+
+            <div class="mt-8 flex flex-wrap items-center gap-3.5">
+              <NuxtLink
+                to="/catalogue"
+                class="btn-press inline-flex items-center justify-center gap-2.5 min-h-[48px] px-7 py-3 rounded-full bg-[#fff5ed] text-[#080c82] text-sm font-bold tracking-[0.01em] hover:bg-white shadow-[0_14px_34px_rgba(8,12,82,0.3)] transition-colors"
+                :tabindex="activeHeroSlide === 1 ? 0 : -1"
+              >
+                <span>Découvrir la collection</span>
+                <span aria-hidden="true">↗</span>
+              </NuxtLink>
+              <NuxtLink
+                to="/catalogue"
+                class="btn-press inline-flex items-center justify-center gap-2 min-h-[48px] px-6 py-3 rounded-full bg-white/12 backdrop-blur-md text-[#fff5ed] border border-white/30 text-sm font-bold hover:bg-white/22 transition-colors"
+                :tabindex="activeHeroSlide === 1 ? 0 : -1"
+              >
+                <span>Voir les 6 teintes</span>
+              </NuxtLink>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Flèches discrètes de navigation entre les 2 Héros -->
+      <button
+        type="button"
+        class="hidden md:flex items-center justify-center w-11 h-11 rounded-full bg-[#0b0e4c]/45 hover:bg-[#0b0e4c]/75 text-[#fff5ed] border border-white/20 backdrop-blur-md absolute left-5 top-1/2 -translate-y-1/2 z-20 transition-all cursor-pointer btn-press"
+        aria-label="Afficher l’autre visuel principal"
+        @click="toggleHeroSlide"
+      >
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M15 18l-6-6 6-6" />
+        </svg>
+      </button>
+      <button
+        type="button"
+        class="hidden md:flex items-center justify-center w-11 h-11 rounded-full bg-[#0b0e4c]/45 hover:bg-[#0b0e4c]/75 text-[#fff5ed] border border-white/20 backdrop-blur-md absolute right-5 top-1/2 -translate-y-1/2 z-20 transition-all cursor-pointer btn-press"
+        aria-label="Afficher le visuel principal suivant"
+        @click="toggleHeroSlide"
+      >
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M9 18l6-6-6-6" />
+        </svg>
+      </button>
+
+      <!-- Pastilles de sélection des 2 Héros (centrées en bas) -->
+      <div
+        class="absolute bottom-5 left-1/2 -translate-x-1/2 z-20 flex items-center gap-2 px-3 py-2 rounded-full bg-[#0b0e4c]/65 backdrop-blur-md border border-white/20 shadow-lg"
+        role="tablist"
+        aria-label="Choisir la scène du hero"
+      >
+        <button
+          type="button"
+          role="tab"
+          :aria-selected="activeHeroSlide === 0"
+          aria-label="Hero 1 : Dormir sur un nuage"
+          class="h-2 rounded-full transition-all duration-300 cursor-pointer"
+          :class="activeHeroSlide === 0 ? 'w-7 bg-[#fff5ed]' : 'w-2 bg-white/45 hover:bg-white/75'"
+          @click="setHeroSlide(0)"
+        />
+        <button
+          type="button"
+          role="tab"
+          :aria-selected="activeHeroSlide === 1"
+          aria-label="Hero 2 : On n’a plus envie de quitter son lit"
+          class="h-2 rounded-full transition-all duration-300 cursor-pointer"
+          :class="activeHeroSlide === 1 ? 'w-7 bg-[#fff5ed]' : 'w-2 bg-white/45 hover:bg-white/75'"
+          @click="setHeroSlide(1)"
+        />
       </div>
 
       <!-- Contrôle Son du Hero : Activer / Désactiver le son -->
@@ -762,7 +878,7 @@
           <p class="text-[#39386b] leading-relaxed">
             Le coton est un classique, la microfibre est bon marché. Le satin de bambou réunit ce que vous cherchez vraiment&nbsp;: la douceur, la fraîcheur et la tranquillité d’esprit.
           </p>
-          <img src="/images/douceur-boreale/generated/line_sleeping_cat.png" alt="Illustration personne et chat endormis sous la lune" loading="lazy" class="w-56 mix-blend-multiply" />
+          <img src="/images/douceur-boreale/generated/line_sleeping_cat.png" alt="Illustration personne et chat endormis sous la lune" loading="lazy" class="w-72 sm:w-80 lg:w-[22rem] -ml-4 sm:-ml-6 mix-blend-multiply" />
         </div>
         <div class="lg:col-span-7 rounded-3xl bg-white border border-[#080c82]/10 shadow-[0_20px_50px_-30px_rgba(8,12,130,0.35)] overflow-hidden">
           <table class="w-full text-sm">
@@ -1343,8 +1459,18 @@ function quickAddToCart(item: typeof parachuteArrivals[0]) {
   }
 }
 
-// Contrôle d’animation du hero (synchronisé avec prefers-reduced-motion)
+// Contrôle d’animation et carrousel des 2 Héros (synchronisé avec prefers-reduced-motion)
 const heroPaused = ref(false)
+const activeHeroSlide = ref<0 | 1>(0)
+const heroSliderPaused = ref(false)
+
+function setHeroSlide(index: 0 | 1) {
+  activeHeroSlide.value = index
+}
+
+function toggleHeroSlide() {
+  activeHeroSlide.value = activeHeroSlide.value === 0 ? 1 : 0
+}
 
 onMounted(() => {
   const reduction = window.matchMedia('(prefers-reduced-motion: reduce)')
@@ -1353,6 +1479,13 @@ onMounted(() => {
     heroPaused.value = event.matches
   }
   reduction.addEventListener('change', handleReductionChange)
+
+  // Alternance douce automatique entre les 2 Héros (pause au survol / focus / reduced-motion)
+  const heroAutoTimer = window.setInterval(() => {
+    if (!heroSliderPaused.value && !heroPaused.value) {
+      toggleHeroSlide()
+    }
+  }, 9000)
 
   // Suivi passif du scroll (Parallaxe et barre de progression)
   const updateScroll = () => {
@@ -1381,6 +1514,7 @@ onMounted(() => {
   })
 
   onUnmounted(() => {
+    window.clearInterval(heroAutoTimer)
     reduction.removeEventListener('change', handleReductionChange)
     window.removeEventListener('scroll', updateScroll)
     observer.disconnect()
@@ -1389,23 +1523,58 @@ onMounted(() => {
 </script>
 
 <style scoped>
+.db-hero-wrapper {
+  position: relative;
+  width: 100%;
+  height: calc(100dvh - var(--app-header-height, 108px));
+  min-height: calc(100dvh - var(--app-header-height, 108px));
+  max-height: calc(100dvh - var(--app-header-height, 108px));
+  overflow: hidden;
+  background-color: #181f47;
+}
+
+.db-hero-slide {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  transition: opacity 700ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.db-hero-slide.is-active {
+  opacity: 1;
+  z-index: 2;
+  pointer-events: auto;
+}
+
+.db-hero-slide.is-inactive {
+  opacity: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+
 .db-hero {
   --ink: #080c82;
   --ivory: #fff5ed;
   --cloud-image: url("/images/douceur-boreale/hero_cloud_sprite.webp");
   isolation: isolate;
-  position: relative;
   overflow: hidden;
   display: grid;
   justify-items: center;
   grid-template-rows: auto 1fr;
-  height: calc(100dvh - var(--app-header-height, 108px));
-  min-height: calc(100dvh - var(--app-header-height, 108px));
-  max-height: calc(100dvh - var(--app-header-height, 108px));
   color: var(--ivory);
   text-align: center;
   font-family: "DM Sans", system-ui, -apple-system, sans-serif;
   background: linear-gradient(180deg, #22228c 0%, #5969ba 54%, #bbc0e3 100%);
+}
+
+.db-hero-editorial {
+  font-family: "DM Sans", system-ui, -apple-system, sans-serif;
+  background-color: #181f47;
+}
+
+.db-hero-editorial-title {
+  font-size: clamp(2.85rem, 5.2vw, 4.75rem);
 }
 
 .sky {
@@ -1576,7 +1745,7 @@ onMounted(() => {
 
 .hero-controls {
   position: absolute;
-  z-index: 4;
+  z-index: 20;
   right: 1.15rem;
   bottom: 1.15rem;
   display: flex;
@@ -1684,7 +1853,7 @@ onMounted(() => {
   transform: translateY(12px) scale(0.95);
 }
 
-.db-hero[data-paused] .animated {
+.db-hero-wrapper[data-paused] .animated {
   animation-play-state: paused;
 }
 
@@ -1699,7 +1868,7 @@ onMounted(() => {
 }
 
 @media (max-width: 720px) {
-  .db-hero {
+  .db-hero-wrapper {
     height: calc(100dvh - var(--app-header-height, 100px));
     min-height: calc(100dvh - var(--app-header-height, 100px));
     max-height: calc(100dvh - var(--app-header-height, 100px));
